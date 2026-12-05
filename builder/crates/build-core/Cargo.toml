@@ -14,7 +14,7 @@ serde_json.workspace = true
 sha1_smol.workspace = true
 thiserror.workspace = true
 
-[target.'cfg(target_os = "linux")'.dependencies]
+[target.'cfg(unix)'.dependencies]
 # (prctl: a child killed with the builder, child.rs)
 libc.workspace = true
 
